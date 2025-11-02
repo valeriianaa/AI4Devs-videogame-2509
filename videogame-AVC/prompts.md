@@ -1,3 +1,5 @@
+# Prompts utilizados para el videojuego
+Creado con ChatGPT GPT-5 mini
 ## Prompt 1: 
 
 I’m working on a new project in which I would like to create a video game. Specifically, a browser platform game (Flappy Bird clone). Can you suggest HTML/CSS/JavaScript frameworks or libraries for such a project?
